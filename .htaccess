@@ -1,0 +1,94 @@
+# =====================================================================
+# Cais Odontologia: .htaccess (Apache 2.4)
+# Requer: mod_rewrite, mod_headers, mod_deflate (mod_expires opcional)
+# =====================================================================
+
+Options -MultiViews -Indexes
+DirectorySlash Off
+RewriteEngine On
+
+# ---------------------------------------------------------------------
+# 1) FORÇAR HTTPS (301)
+#    Já envia direto para o domínio sem www, evitando um redirecionamento extra.
+#    X-Forwarded-Proto cobre hospedagens atrás de proxy/CDN.
+# ---------------------------------------------------------------------
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L,NE]
+
+# ---------------------------------------------------------------------
+# 2) PADRONIZAR SEM WWW (301)
+# ---------------------------------------------------------------------
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L,NE]
+
+# ---------------------------------------------------------------------
+# 3) URL LIMPA: uma única URL válida por página
+# ---------------------------------------------------------------------
+# Regra A (redirecionamento 301): /sobre.html -> /sobre
+#   THE_REQUEST lê a requisição original do navegador, então a Regra B
+#   (reescrita interna) não entra em loop com esta.
+RewriteCond %{THE_REQUEST} \s/+index(?:\.html)?[\s?] [NC]
+RewriteRule ^ / [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+([^?\s]+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L,NE]
+
+# Barra final: /sobre/ -> /sobre (só quando existe o .html correspondente)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# Regra B (reescrita interna): /sobre entrega sobre.html, sem mudar a URL.
+#   Vale também para /servicos e /blog, que existem como arquivo e como pasta.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)$ /$1.html [L]
+
+# ---------------------------------------------------------------------
+# 4) PÁGINA 404
+# ---------------------------------------------------------------------
+ErrorDocument 404 /404.html
+
+# ---------------------------------------------------------------------
+# 5) COMPRESSÃO GZIP
+# ---------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript text/javascript application/x-javascript application/json
+  AddOutputFilterByType DEFLATE image/svg+xml application/xml application/rss+xml application/xhtml+xml
+  AddOutputFilterByType DEFLATE font/ttf font/otf font/eot application/vnd.ms-fontobject application/x-font-ttf application/font-sfnt image/x-icon
+</IfModule>
+
+# Tipos corretos para o gzip reconhecer SVG, fontes e feed
+<IfModule mod_mime.c>
+  AddType image/svg+xml .svg
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType font/woff .woff
+  AddType font/ttf .ttf
+  AddType font/otf .otf
+  AddType application/rss+xml .rss
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 6) CACHE QUASE ZERADO (atualizações aparecem logo após o deploy)
+# ---------------------------------------------------------------------
+# Desliga cabeçalhos Expires longos que a hospedagem possa aplicar por padrão
+<IfModule mod_expires.c>
+  ExpiresActive Off
+</IfModule>
+
+<IfModule mod_headers.c>
+  # HTML (e sitemap/feed/robots): o navegador sempre confere se há versão nova
+  <FilesMatch "\.(html?|xml|txt)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+    Header unset Expires
+  </FilesMatch>
+
+  # CSS, JS, imagens e fontes: no máximo 1 hora
+  <FilesMatch "\.(css|js|mjs|webp|png|jpe?g|gif|svg|ico|avif|woff2?|ttf|otf|eot)$">
+    Header set Cache-Control "max-age=3600"
+    Header unset Expires
+  </FilesMatch>
+</IfModule>

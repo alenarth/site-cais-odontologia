@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<script>
+  /* Google Consent Mode v2: tudo negado por padrão, antes de qualquer tag do Google */
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', wait_for_update: 500
+  });
+  try {
+    if (localStorage.getItem('cais_consent') === 'granted') {
+      gtag('consent', 'update', {
+        ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'
+      });
+    }
+  } catch (e) {}
+</script>
+<!-- GA4 (desativado: google_analytics_id vazio em /01-briefing/projeto.yaml).
+     Para ativar, troque G-XXXXXXXXXX pelo ID e remova este comentário:
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');</script>
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog de Saúde Bucal | Cais Odontologia em Boa Viagem</title>
+<meta name="description" content="Artigos dos especialistas da Cais Odontologia sobre implantes, estética do sorriso e saúde bucal da família.">
+<link rel="canonical" href="https://caisodontologia.com.br/blog">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Cais Odontologia">
+<meta property="og:title" content="Blog de Saúde Bucal | Cais Odontologia em Boa Viagem">
+<meta property="og:description" content="Artigos dos especialistas da Cais Odontologia sobre implantes, estética do sorriso e saúde bucal da família.">
+<meta property="og:url" content="https://caisodontologia.com.br/blog">
+<meta property="og:image" content="https://caisodontologia.com.br/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Blog de Saúde Bucal | Cais Odontologia em Boa Viagem">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog de Saúde Bucal | Cais Odontologia em Boa Viagem">
+<meta name="twitter:description" content="Artigos dos especialistas da Cais Odontologia sobre implantes, estética do sorriso e saúde bucal da família.">
+<meta name="twitter:image" content="https://caisodontologia.com.br/assets/img/og-image.jpg">
+<meta name="twitter:image:alt" content="Blog de Saúde Bucal | Cais Odontologia em Boa Viagem">
+<meta name="theme-color" content="#12355B">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Blog da Cais Odontologia" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primaria: '#12355B', secundaria: '#FF7A59', fundo: '#F9FAFB', texto: '#111827',
+        escuro: '#0B1F36', suave: '#EEF3F8', cinza: '#4B5563', borda: '#E5E7EB'
+      },
+      fontFamily: { sans: ['Outfit', 'system-ui', 'sans-serif'] },
+      boxShadow: { card: '0 0 60px 0 rgba(0,0,0,0.1)' }
+    }
+  }
+};</script>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.8/dist/cdn.min.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://caisodontologia.com.br/#organization", "name": "Cais Odontologia", "url": "https://caisodontologia.com.br/", "logo": {"@type": "ImageObject", "@id": "https://caisodontologia.com.br/#logo", "url": "https://caisodontologia.com.br/assets/img/logo.png", "contentUrl": "https://caisodontologia.com.br/assets/img/logo.png", "width": 468, "height": 200, "caption": "Cais Odontologia"}, "image": {"@id": "https://caisodontologia.com.br/#logo"}, "telephone": "+5581900000000", "sameAs": ["https://instagram.com/caisodontologia", "https://facebook.com/caisodontologia"]}, {"@type": "WebSite", "@id": "https://caisodontologia.com.br/#website", "url": "https://caisodontologia.com.br/", "name": "Cais Odontologia", "inLanguage": "pt-BR", "publisher": {"@id": "https://caisodontologia.com.br/#organization"}}, {"@type": "CollectionPage", "@id": "https://caisodontologia.com.br/blog", "url": "https://caisodontologia.com.br/blog", "name": "Blog de Saúde Bucal | Cais Odontologia em Boa Viagem", "description": "Artigos dos especialistas da Cais Odontologia sobre implantes, estética do sorriso e saúde bucal da família.", "isPartOf": {"@id": "https://caisodontologia.com.br/#website"}, "inLanguage": "pt-BR", "breadcrumb": {"@id": "https://caisodontologia.com.br/blog#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://caisodontologia.com.br/assets/img/og-image.jpg"}, "about": {"@id": "https://caisodontologia.com.br/blog#blog"}, "mainEntity": {"@id": "https://caisodontologia.com.br/blog#lista"}}, {"@type": "BreadcrumbList", "@id": "https://caisodontologia.com.br/blog#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://caisodontologia.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://caisodontologia.com.br/blog"}]}, {"@type": "Blog", "@id": "https://caisodontologia.com.br/blog#blog", "name": "Blog de Saúde Bucal da Cais Odontologia", "url": "https://caisodontologia.com.br/blog", "description": "Artigos dos especialistas da Cais Odontologia sobre implantes, estética do sorriso e saúde bucal da família.", "inLanguage": "pt-BR", "publisher": {"@id": "https://caisodontologia.com.br/#organization"}, "blogPost": [{"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/primeira-consulta-dentista-crianca#article", "headline": "Primeira consulta no dentista: com que idade levar a criança?", "url": "https://caisodontologia.com.br/blog/primeira-consulta-dentista-crianca", "datePublished": "2026-12-08", "articleSection": "Saúde Bucal da Família"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/lentes-de-contato-dental-preco#article", "headline": "Lentes de contato dental: preço, durabilidade e cuidados", "url": "https://caisodontologia.com.br/blog/lentes-de-contato-dental-preco", "datePublished": "2026-12-05", "articleSection": "Estética do Sorriso"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/quanto-custa-implante-dentario-recife#article", "headline": "Quanto custa um implante dentário em Recife em 2026?", "url": "https://caisodontologia.com.br/blog/quanto-custa-implante-dentario-recife", "datePublished": "2026-12-02", "articleSection": "Implantes e Reabilitação"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/lentes-ou-clareamento#article", "headline": "Lentes de contato ou clareamento: qual escolher?", "url": "https://caisodontologia.com.br/blog/lentes-ou-clareamento", "datePublished": "2026-11-30", "articleSection": "Estética do Sorriso"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/enxerto-osseo-implante#article", "headline": "Quem tem pouco osso pode fazer implante? Entenda o enxerto", "url": "https://caisodontologia.com.br/blog/enxerto-osseo-implante", "datePublished": "2026-11-26", "articleSection": "Implantes e Reabilitação"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/sensibilidade-nos-dentes#article", "headline": "Sensibilidade nos dentes: causas e como tratar", "url": "https://caisodontologia.com.br/blog/sensibilidade-nos-dentes", "datePublished": "2026-11-24", "articleSection": "Saúde Bucal da Família"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/alinhador-invisivel-funciona#article", "headline": "Alinhador invisível funciona? Prós, contras e tempo de uso", "url": "https://caisodontologia.com.br/blog/alinhador-invisivel-funciona", "datePublished": "2026-11-20", "articleSection": "Estética do Sorriso"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/implante-ou-protese#article", "headline": "Implante ou prótese: qual a melhor opção para repor dentes?", "url": "https://caisodontologia.com.br/blog/implante-ou-protese", "datePublished": "2026-11-17", "articleSection": "Implantes e Reabilitação"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/quando-fazer-tratamento-de-canal#article", "headline": "Quando o tratamento de canal é necessário? 5 sinais de alerta", "url": "https://caisodontologia.com.br/blog/quando-fazer-tratamento-de-canal", "datePublished": "2026-11-13", "articleSection": "Saúde Bucal da Família"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/clareamento-caseiro-ou-consultorio#article", "headline": "Clareamento dental caseiro ou de consultório: diferenças", "url": "https://caisodontologia.com.br/blog/clareamento-caseiro-ou-consultorio", "datePublished": "2026-11-10", "articleSection": "Estética do Sorriso"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/implante-dentario-doi#article", "headline": "Implante dentário dói? Como é a cirurgia e a recuperação", "url": "https://caisodontologia.com.br/blog/implante-dentario-doi", "datePublished": "2026-11-06", "articleSection": "Implantes e Reabilitação"}, {"@type": "BlogPosting", "@id": "https://caisodontologia.com.br/blog/de-quanto-em-quanto-tempo-ir-ao-dentista#article", "headline": "De quanto em quanto tempo ir ao dentista?", "url": "https://caisodontologia.com.br/blog/de-quanto-em-quanto-tempo-ir-ao-dentista", "datePublished": "2026-11-03", "articleSection": "Saúde Bucal da Família"}]}, {"@type": "ItemList", "@id": "https://caisodontologia.com.br/blog#lista", "numberOfItems": 12, "itemListOrder": "https://schema.org/ItemListOrderDescending", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Primeira consulta no dentista: com que idade levar a criança?", "url": "https://caisodontologia.com.br/blog/primeira-consulta-dentista-crianca"}, {"@type": "ListItem", "position": 2, "name": "Lentes de contato dental: preço, durabilidade e cuidados", "url": "https://caisodontologia.com.br/blog/lentes-de-contato-dental-preco"}, {"@type": "ListItem", "position": 3, "name": "Quanto custa um implante dentário em Recife em 2026?", "url": "https://caisodontologia.com.br/blog/quanto-custa-implante-dentario-recife"}, {"@type": "ListItem", "position": 4, "name": "Lentes de contato ou clareamento: qual escolher?", "url": "https://caisodontologia.com.br/blog/lentes-ou-clareamento"}, {"@type": "ListItem", "position": 5, "name": "Quem tem pouco osso pode fazer implante? Entenda o enxerto", "url": "https://caisodontologia.com.br/blog/enxerto-osseo-implante"}, {"@type": "ListItem", "position": 6, "name": "Sensibilidade nos dentes: causas e como tratar", "url": "https://caisodontologia.com.br/blog/sensibilidade-nos-dentes"}, {"@type": "ListItem", "position": 7, "name": "Alinhador invisível funciona? Prós, contras e tempo de uso", "url": "https://caisodontologia.com.br/blog/alinhador-invisivel-funciona"}, {"@type": "ListItem", "position": 8, "name": "Implante ou prótese: qual a melhor opção para repor dentes?", "url": "https://caisodontologia.com.br/blog/implante-ou-protese"}, {"@type": "ListItem", "position": 9, "name": "Quando o tratamento de canal é necessário? 5 sinais de alerta", "url": "https://caisodontologia.com.br/blog/quando-fazer-tratamento-de-canal"}, {"@type": "ListItem", "position": 10, "name": "Clareamento dental caseiro ou de consultório: diferenças", "url": "https://caisodontologia.com.br/blog/clareamento-caseiro-ou-consultorio"}, {"@type": "ListItem", "position": 11, "name": "Implante dentário dói? Como é a cirurgia e a recuperação", "url": "https://caisodontologia.com.br/blog/implante-dentario-doi"}, {"@type": "ListItem", "position": 12, "name": "De quanto em quanto tempo ir ao dentista?", "url": "https://caisodontologia.com.br/blog/de-quanto-em-quanto-tempo-ir-ao-dentista"}]}]}</script>
+</head>
+<body class="bg-white font-sans text-texto antialiased">
+<div id="consent-bar" class="hidden fixed inset-x-0 bottom-0 z-50 border-t border-borda bg-white/95 backdrop-blur shadow-card" role="region" aria-label="Aviso de cookies">
+  <div class="mx-auto w-full max-w-[1140px] px-4 sm:px-6 flex flex-col gap-3 py-3 md:flex-row md:items-center md:justify-between">
+    <p class="text-texto">Usamos cookies para carregar o mapa e entender como o site é usado. Você pode aceitar ou recusar. <a href="/privacidade" class="tap-inline font-semibold text-primaria underline underline-offset-4">Leia a nossa Política de Privacidade</a></p>
+    <div class="flex gap-2 shrink-0">
+      <button type="button" id="consent-reject" class="btn border-2 border-primaria text-primaria hover:bg-suave">Recusar</button>
+      <button type="button" id="consent-accept" class="btn bg-primaria text-white hover:bg-secundaria hover:text-texto">Aceitar</button>
+    </div>
+  </div>
+</div>
+<a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-white focus:px-4 focus:py-3">Pular para o conteúdo</a>
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-borda" x-data="{ open: false }" @keydown.escape.window="open = false" @click.outside="open = false">
+  <div class="mx-auto w-full max-w-[1140px] px-4 sm:px-6 flex h-[72px] items-center justify-between gap-4">
+    <a href="/" class="flex min-h-[44px] items-center" aria-label="Cais Odontologia, página inicial">
+      <img src="/assets/img/logo.png" alt="Cais Odontologia" width="468" height="200" loading="eager" fetchpriority="high" decoding="async" class="h-10 w-auto">
+    </a>
+    <nav aria-label="Menu principal" class="hidden lg:flex items-center"><a href="/" class="link-touch px-3 text-texto hover:text-primaria">Início</a><a href="/servicos" class="link-touch px-3 text-texto hover:text-primaria">Serviços</a><a href="/sobre" class="link-touch px-3 text-texto hover:text-primaria">Sobre</a><a href="/blog" class="link-touch px-3 text-primaria font-semibold" aria-current=page>Blog</a><a href="/faq" class="link-touch px-3 text-texto hover:text-primaria">FAQ</a><a href="/contato" class="link-touch px-3 text-texto hover:text-primaria">Contato</a></nav>
+    <div class="hidden lg:block"><a href="https://wa.me/5581900000000?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Cais%20Odontologia." target="_blank" rel="noopener" class="btn bg-primaria text-white hover:bg-secundaria hover:text-texto !px-5"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Agendar avaliação</span></a></div>
+    <button type="button" class="lg:hidden inline-flex h-12 w-12 items-center justify-center rounded-full text-primaria hover:bg-suave"
+      @click="open = !open" :aria-expanded="open.toString()" aria-expanded="false" aria-controls="menu-mobile">
+      <span class="sr-only" x-text="open ? 'Fechar menu' : 'Abrir menu'">Abrir menu</span>
+      <span :class="{ 'hidden': open }"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span class="hidden" :class="{ 'hidden': !open }"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+    </button>
+  </div>
+  <div id="menu-mobile" class="hidden lg:hidden border-t border-borda bg-white" :class="{ 'hidden': !open }">
+    <nav aria-label="Menu mobile" class="mx-auto w-full max-w-[1140px] px-4 sm:px-6 py-3"><a href="/" class="flex min-h-[48px] items-center border-b border-borda px-1 text-lg text-texto hover:text-primaria">Início</a><a href="/servicos" class="flex min-h-[48px] items-center border-b border-borda px-1 text-lg text-texto hover:text-primaria">Serviços</a><a href="/sobre" class="flex min-h-[48px] items-center border-b border-borda px-1 text-lg text-texto hover:text-primaria">Sobre</a><a href="/blog" class="flex min-h-[48px] items-center border-b border-borda px-1 text-lg text-primaria font-semibold">Blog</a><a href="/faq" class="flex min-h-[48px] items-center border-b border-borda px-1 text-lg text-texto hover:text-primaria">FAQ</a><a href="/contato" class="flex min-h-[48px] items-center border-b border-borda px-1 text-lg text-texto hover:text-primaria">Contato</a>
+      <div class="py-4"><a href="https://wa.me/5581900000000?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Cais%20Odontologia." target="_blank" rel="noopener" class="btn bg-primaria text-white hover:bg-secundaria hover:text-texto w-full justify-center"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Agendar avaliação no WhatsApp</span></a></div>
+    </nav>
+  </div>
+</header>
+<main id="conteudo">
+<section class="relative overflow-hidden bg-escuro text-white">
+  <img src="/assets/img/banners/blog.webp" alt="Dentista da Cais Odontologia escrevendo conteúdo sobre saúde bucal" width="1920" height="700" loading="eager" fetchpriority="high" decoding="async" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(11,31,54,0.95)_0%,rgba(11,31,54,0.55)_100%)]"></div>
+  <div class="mx-auto w-full max-w-[1140px] px-4 sm:px-6 relative py-12 md:py-20">
+    <nav aria-label="Trilha de navegação" class="text-sm leading-snug text-white/85"><ol class="leading-[44px]"><li class="inline"><a class="link-touch hover:underline underline-offset-4" href="/">Home</a></li><li class="inline"><span aria-hidden="true" class="mx-2 opacity-60">›</span><span aria-current="page">Blog</span></li></ol></nav>
+    <h1 class="mt-4 max-w-3xl text-[2rem] leading-tight md:text-5xl font-semibold">Blog de Saúde Bucal da Cais Odontologia</h1>
+    <p class="mt-4 max-w-2xl text-base md:text-lg text-white/90">Conteúdos escritos pelos nossos especialistas para você entender os tratamentos, comparar opções e cuidar do sorriso com informação de verdade.</p>
+    
+  </div>
+</section>
+<section class="bg-suave py-14 md:py-20 lg:py-28" aria-label="Artigos">
+  <div class="mx-auto w-full max-w-[1140px] px-4 sm:px-6"><div class="grid gap-[21px] md:grid-cols-2 lg:grid-cols-3"><article class="card flex flex-col">
+  <a href="/blog/primeira-consulta-dentista-crianca" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/primeira-consulta-dentista-crianca.webp" alt="Primeira consulta no dentista: com que idade levar a criança?" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-12-08">8 de dezembro de 2026</time> · Saúde Bucal da Família</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/primeira-consulta-dentista-crianca" class="hover:text-primaria">Primeira consulta no dentista: com que idade levar a criança?</a></h2>
+    <p class="mt-3 flex-1 text-cinza">A primeira consulta no odontopediatra deve acontecer cedo. Veja a idade certa, como preparar a criança e o que acontece no consultório.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dra. Marina Lins</p>
+    <a href="/blog/primeira-consulta-dentista-crianca" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Primeira consulta no dentista: com que idade levar a criança?</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/lentes-de-contato-dental-preco" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/lentes-de-contato-dental-preco.webp" alt="Lentes de contato dental: preço, durabilidade e cuidados" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-12-05">5 de dezembro de 2026</time> · Estética do Sorriso</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/lentes-de-contato-dental-preco" class="hover:text-primaria">Lentes de contato dental: preço, durabilidade e cuidados</a></h2>
+    <p class="mt-3 flex-1 text-cinza">Entenda o que influencia o valor das lentes de contato dental, quanto tempo elas duram e quais cuidados mantêm o sorriso bonito por muitos anos.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dra. Camila Arruda</p>
+    <a href="/blog/lentes-de-contato-dental-preco" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Lentes de contato dental: preço, durabilidade e cuidados</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/quanto-custa-implante-dentario-recife" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/quanto-custa-implante-dentario-recife.webp" alt="Quanto custa um implante dentário em Recife em 2026?" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-12-02">2 de dezembro de 2026</time> · Implantes e Reabilitação</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/quanto-custa-implante-dentario-recife" class="hover:text-primaria">Quanto custa um implante dentário em Recife em 2026?</a></h2>
+    <p class="mt-3 flex-1 text-cinza">O preço do implante não é um número fixo. Veja o que entra na conta, por que a tomografia vem antes do orçamento e como comparar propostas com segurança.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dr. Rafael Montenegro</p>
+    <a href="/blog/quanto-custa-implante-dentario-recife" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Quanto custa um implante dentário em Recife em 2026?</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/lentes-ou-clareamento" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/lentes-ou-clareamento.webp" alt="Lentes de contato ou clareamento: qual escolher?" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-30">30 de novembro de 2026</time> · Estética do Sorriso</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/lentes-ou-clareamento" class="hover:text-primaria">Lentes de contato ou clareamento: qual escolher?</a></h2>
+    <p class="mt-3 flex-1 text-cinza">Clareamento muda a cor; lentes mudam cor, formato e pequenos espaços. Entenda quando cada um é indicado e por que, às vezes, o melhor é combinar.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dra. Camila Arruda</p>
+    <a href="/blog/lentes-ou-clareamento" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Lentes de contato ou clareamento: qual escolher?</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/enxerto-osseo-implante" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/enxerto-osseo-implante.webp" alt="Quem tem pouco osso pode fazer implante? Entenda o enxerto" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-26">26 de novembro de 2026</time> · Implantes e Reabilitação</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/enxerto-osseo-implante" class="hover:text-primaria">Quem tem pouco osso pode fazer implante? Entenda o enxerto</a></h2>
+    <p class="mt-3 flex-1 text-cinza">A falta de osso é comum em quem perdeu dentes há algum tempo. Veja como o enxerto ósseo permite colocar o implante com segurança.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dr. Rafael Montenegro</p>
+    <a href="/blog/enxerto-osseo-implante" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Quem tem pouco osso pode fazer implante? Entenda o enxerto</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/sensibilidade-nos-dentes" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/sensibilidade-nos-dentes.webp" alt="Sensibilidade nos dentes: causas e como tratar" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-24">24 de novembro de 2026</time> · Saúde Bucal da Família</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/sensibilidade-nos-dentes" class="hover:text-primaria">Sensibilidade nos dentes: causas e como tratar</a></h2>
+    <p class="mt-3 flex-1 text-cinza">A sensibilidade dentária é comum e quase sempre tem tratamento. Entenda o que causa, o que fazer em casa e quando procurar o dentista.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dra. Juliana Pessoa</p>
+    <a href="/blog/sensibilidade-nos-dentes" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Sensibilidade nos dentes: causas e como tratar</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/alinhador-invisivel-funciona" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/alinhador-invisivel-funciona.webp" alt="Alinhador invisível funciona? Prós, contras e tempo de uso" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-20">20 de novembro de 2026</time> · Estética do Sorriso</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/alinhador-invisivel-funciona" class="hover:text-primaria">Alinhador invisível funciona? Prós, contras e tempo de uso</a></h2>
+    <p class="mt-3 flex-1 text-cinza">O alinhador funciona muito bem quando bem indicado e usado do jeito certo. Veja prós, contras, tempo de tratamento e cuidados.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dra. Camila Arruda</p>
+    <a href="/blog/alinhador-invisivel-funciona" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Alinhador invisível funciona? Prós, contras e tempo de uso</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/implante-ou-protese" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/implante-ou-protese.webp" alt="Implante ou prótese: qual a melhor opção para repor dentes?" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-17">17 de novembro de 2026</time> · Implantes e Reabilitação</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/implante-ou-protese" class="hover:text-primaria">Implante ou prótese: qual a melhor opção para repor dentes?</a></h2>
+    <p class="mt-3 flex-1 text-cinza">Implante, ponte fixa e prótese removível resolvem o mesmo problema de formas diferentes. Veja as vantagens e limitações de cada uma.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dr. Rafael Montenegro</p>
+    <a href="/blog/implante-ou-protese" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Implante ou prótese: qual a melhor opção para repor dentes?</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/quando-fazer-tratamento-de-canal" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/quando-fazer-tratamento-de-canal.webp" alt="Quando o tratamento de canal é necessário? 5 sinais de alerta" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-13">13 de novembro de 2026</time> · Saúde Bucal da Família</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/quando-fazer-tratamento-de-canal" class="hover:text-primaria">Quando o tratamento de canal é necessário? 5 sinais de alerta</a></h2>
+    <p class="mt-3 flex-1 text-cinza">Alguns sinais indicam que a polpa do dente está inflamada ou infeccionada. Reconhecer cedo ajuda a salvar o dente e evitar dor maior.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dra. Juliana Pessoa</p>
+    <a href="/blog/quando-fazer-tratamento-de-canal" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Quando o tratamento de canal é necessário? 5 sinais de alerta</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/clareamento-caseiro-ou-consultorio" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/clareamento-caseiro-ou-consultorio.webp" alt="Clareamento dental caseiro ou de consultório: diferenças" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-10">10 de novembro de 2026</time> · Estética do Sorriso</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/clareamento-caseiro-ou-consultorio" class="hover:text-primaria">Clareamento dental caseiro ou de consultório: diferenças</a></h2>
+    <p class="mt-3 flex-1 text-cinza">As duas técnicas clareiam com segurança quando supervisionadas. Veja as diferenças de tempo, sensibilidade e resultado para escolher a sua.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dra. Camila Arruda</p>
+    <a href="/blog/clareamento-caseiro-ou-consultorio" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Clareamento dental caseiro ou de consultório: diferenças</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/implante-dentario-doi" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/implante-dentario-doi.webp" alt="Implante dentário dói? Como é a cirurgia e a recuperação" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-06">6 de novembro de 2026</time> · Implantes e Reabilitação</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/implante-dentario-doi" class="hover:text-primaria">Implante dentário dói? Como é a cirurgia e a recuperação</a></h2>
+    <p class="mt-3 flex-1 text-cinza">O medo de dor é o principal motivo para adiar o implante. Entenda o que acontece na cirurgia, o que é normal sentir depois e como acelerar a recuperação.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dr. Rafael Montenegro</p>
+    <a href="/blog/implante-dentario-doi" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">Implante dentário dói? Como é a cirurgia e a recuperação</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article><article class="card flex flex-col">
+  <a href="/blog/de-quanto-em-quanto-tempo-ir-ao-dentista" tabindex="-1" aria-hidden="true"><img src="/assets/img/blog/de-quanto-em-quanto-tempo-ir-ao-dentista.webp" alt="De quanto em quanto tempo ir ao dentista?" width="1200" height="675" loading="lazy" decoding="async" class="w-full aspect-[16/9] object-cover"></a>
+  <div class="flex flex-1 flex-col p-6 md:p-8">
+    <p class="text-sm text-cinza"><time datetime="2026-11-03">3 de novembro de 2026</time> · Saúde Bucal da Família</p>
+    <h2 class="mt-2 text-xl font-semibold leading-snug"><a href="/blog/de-quanto-em-quanto-tempo-ir-ao-dentista" class="hover:text-primaria">De quanto em quanto tempo ir ao dentista?</a></h2>
+    <p class="mt-3 flex-1 text-cinza">A regra dos 6 meses funciona para a maioria, mas não para todos. Veja a frequência ideal de consultas para cada fase da vida e cada situação.</p>
+    <p class="mt-4 text-sm font-medium text-texto">Por Dra. Marina Lins</p>
+    <a href="/blog/de-quanto-em-quanto-tempo-ir-ao-dentista" class="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primaria hover:text-secundaria">Ler o artigo <span class="sr-only">De quanto em quanto tempo ir ao dentista?</span><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</article></div></div>
+</section>
+<section class="relative overflow-hidden bg-escuro text-white">
+  <img src="/assets/img/home/cta-final-bg.webp" alt="Paciente sorrindo na recepção da Cais Odontologia" width="1920" height="900" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,31,54,0.35)_0%,rgba(11,31,54,0.9)_55%)]"></div>
+  <div class="mx-auto w-full max-w-[1140px] px-4 sm:px-6 relative flex justify-end py-14 md:py-20 lg:py-28">
+    <div class="w-full md:w-1/2 md:p-8">
+      <h2 class="text-[1.25rem] md:text-[1.5625rem] lg:text-[1.9375rem] font-semibold leading-[1.3]">Agende Sua Avaliação na Cais Odontologia</h2>
+      <p class="mt-4 text-white/90">Ficou com alguma dúvida depois da leitura? Fale com um especialista pelo WhatsApp.</p>
+      <div class="mt-6 flex flex-wrap gap-3"><a href="https://wa.me/5581900000000?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Cais%20Odontologia." target="_blank" rel="noopener" class="btn bg-white text-primaria hover:bg-secundaria hover:text-texto "><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>Agendar avaliação no WhatsApp</span></a></div>
+      
+    </div>
+  </div>
+</section>
+</main>
+<footer class="bg-escuro text-white/80">
+  <div class="mx-auto w-full max-w-[1140px] px-4 sm:px-6 grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
+    <div>
+      <a href="/" class="inline-flex min-h-[44px] items-center" aria-label="Cais Odontologia, página inicial"><img src="/assets/img/logo-branco.png" alt="Cais Odontologia" width="468" height="200" loading="lazy" decoding="async" class="h-10 w-auto"></a>
+      <p class="mt-4">Responsável técnico: Dr. Rafael Montenegro · CRO-PE 00001</p>
+      <div class="mt-4 flex gap-2">
+        <a href="https://instagram.com/caisodontologia" target="_blank" rel="noopener" aria-label="Instagram da Cais Odontologia" class="icon-circle h-11 w-11 bg-white/10 hover:bg-secundaria hover:text-texto"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://facebook.com/caisodontologia" target="_blank" rel="noopener" aria-label="Facebook da Cais Odontologia" class="icon-circle h-11 w-11 bg-white/10 hover:bg-secundaria hover:text-texto"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3.5h2V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <p class="font-semibold text-white text-lg">Navegação</p>
+      <ul class="mt-3 space-y-1"><li><a class="link-touch hover:text-white" href="/servicos">Serviços</a></li><li><a class="link-touch hover:text-white" href="/sobre">Sobre</a></li><li><a class="link-touch hover:text-white" href="/blog">Blog</a></li><li><a class="link-touch hover:text-white" href="/faq">FAQ</a></li><li><a class="link-touch hover:text-white" href="/contato">Contato</a></li></ul>
+    </div>
+    <div>
+      <p class="font-semibold text-white text-lg">Contato</p>
+      <ul class="mt-3 space-y-1">
+        <li><a class="link-touch hover:text-white" href="tel:+5581900000000">Telefone (81) 90000-0000</a></li>
+        <li><a class="link-touch hover:text-white" href="https://wa.me/5581900000000?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Cais%20Odontologia." target="_blank" rel="noopener">WhatsApp (81) 90000-0000</a></li>
+        <li class="pt-2">Av. Conselheiro Aguiar, 2500, Sala 701 - Boa Viagem, Recife - PE</li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-semibold text-white text-lg">Horário</p>
+      <p class="mt-3">Seg a Sex 8h às 20h | Sáb 8h às 13h</p>
+      <ul class="mt-4 space-y-1">
+        <li><a class="link-touch hover:text-white" href="/privacidade">Política de Privacidade</a></li>
+        <li><a class="link-touch hover:text-white" href="/privacidade#cookies" data-manage-cookies>Gerenciar cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="mx-auto w-full max-w-[1140px] px-4 sm:px-6 flex flex-col gap-1 py-6 text-sm md:flex-row md:justify-between">
+      <p>© 2026 Cais Odontologia. Todos os direitos reservados.</p>
+      <p>Projeto exemplo: empresa fictícia criada para portfólio. · Desenvolvido por Duplo A Studio</p>
+    </div>
+  </div>
+</footer>
+<a href="https://wa.me/5581900000000?text=Ol%C3%A1%21%20Li%20o%20blog%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" class="wa-float" aria-label="Conversar no WhatsApp"><svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<script src="/assets/js/script.js" defer></script>
+</body>
+</html>

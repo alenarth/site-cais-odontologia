@@ -12,9 +12,13 @@
 ![Schema.org](https://img.shields.io/badge/Schema.org-JSON--LD-12355B?style=flat-square)
 ![LGPD](https://img.shields.io/badge/LGPD-Consent_Mode_v2-FF7A59?style=flat-square)
 
+### [🌐 Ver o site no ar](https://caisodontologia.offstagealen.com/)
+
+`caisodontologia.offstagealen.com`
+
 </div>
 
-![Página inicial do site da Cais Odontologia](.github/preview.jpg)
+[![Página inicial do site da Cais Odontologia](.github/preview.jpg)](https://caisodontologia.offstagealen.com/)
 
 > [!NOTE]
 > Projeto de portfólio. A Cais Odontologia é uma clínica **fictícia**: nomes, telefone, CNPJ, avaliações e depoimentos são ilustrativos. As fotos são do [Pexels](https://www.pexels.com).
@@ -22,6 +26,8 @@
 ## Sobre o projeto
 
 Site estático e multipágina pensado para converter visitas em agendamentos pelo WhatsApp, sem formulários. Foco em SEO local ("dentista em Boa Viagem"), experiência no celular e conformidade com a LGPD.
+
+**No ar em:** https://caisodontologia.offstagealen.com/
 
 ## Destaques
 

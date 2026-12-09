@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Sitemap: https://caisodontologia.com.br/sitemap.xml
+Sitemap: https://caisodontologia.offstagealen.com/sitemap.xml
 
 # Permitir crawlers de IA (importante para visibilidade em buscas com IA em 2026)
 User-agent: GPTBot
